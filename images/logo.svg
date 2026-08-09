@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 340" role="img" aria-label="Logo Nasi Kuning Ayam Bakar Mak Iyo">
+<title>Logo Nasi Kuning Ayam Bakar Mak Iyo</title>
+<circle cx="180" cy="180" r="150" fill="#FBF2DE" stroke="#1F3A2E" stroke-width="4"/>
+<circle cx="180" cy="180" r="138" fill="none" stroke="#D9971C" stroke-width="1.5"/>
+
+<path d="M155,135 C145,121 152,107 142,93" stroke="#A8431F" stroke-width="5" fill="none" stroke-linecap="round" opacity="0.65"/>
+<path d="M142,93 C134,81 143,67 135,53" stroke="#A8431F" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.45"/>
+<path d="M135,53 C133,47 135,43 132,39" stroke="#A8431F" stroke-width="1.5" fill="none" stroke-linecap="round" opacity="0.28"/>
+
+<path d="M205,135 C215,121 208,107 218,93" stroke="#A8431F" stroke-width="5" fill="none" stroke-linecap="round" opacity="0.65"/>
+<path d="M218,93 C226,81 217,67 225,53" stroke="#A8431F" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.45"/>
+<path d="M225,53 C227,47 225,43 228,39" stroke="#A8431F" stroke-width="1.5" fill="none" stroke-linecap="round" opacity="0.28"/>
+
+<path d="M123,173 L180,125 L237,173" stroke="#1F3A2E" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M135,173 L180,139 L225,173" stroke="#1F3A2E" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.55"/>
+<rect x="168" y="148" width="24" height="24" fill="none" stroke="#1F3A2E" stroke-width="3"/>
+<line x1="180" y1="148" x2="180" y2="172" stroke="#1F3A2E" stroke-width="2"/>
+<line x1="168" y1="160" x2="192" y2="160" stroke="#1F3A2E" stroke-width="2"/>
+<line x1="110" y1="173" x2="250" y2="173" stroke="#1F3A2E" stroke-width="5" stroke-linecap="round"/>
+
+<text x="180" y="207" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" letter-spacing="2" fill="#1F3A2E">Nasi Kuning</text>
+<text x="180" y="232" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" letter-spacing="2" fill="#1F3A2E">Ayam Bakar</text>
+<text x="180" y="283" text-anchor="middle" font-family="Georgia, serif" font-weight="700" font-style="italic" font-size="38" fill="#A8431F">Mak Iyo</text>
+<path d="M135,295 Q180,305 225,295" stroke="#D9971C" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+</svg>
